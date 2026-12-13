@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculus II Notes – Student Marketplace</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">📚 Student<span>Market</span></a>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="navbar__links">
+        <a href="index.html">Home</a>
+        <a href="add-item.html">Add Item</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html" class="btn-nav">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── BREADCRUMB ── -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <a href="index.html">Notes</a>
+    <span>›</span>
+    <span>Calculus II – Complete Notes</span>
+  </nav>
+
+  <!-- ── ITEM DETAIL ── -->
+  <main class="item-detail">
+
+    <!-- Left: Image -->
+    <div class="item-detail__image">
+      <img
+        src="https://picsum.photos/seed/notes1/800/600"
+        alt="Calculus II Complete Notes cover"
+      />
+    </div>
+
+    <!-- Right: Info -->
+    <div class="item-detail__info">
+      <span class="item-detail__category">📝 Notes</span>
+      <h1 class="item-detail__title">Calculus II – Complete Notes</h1>
+      <p class="item-detail__price">$4.99</p>
+
+      <p class="item-detail__desc">
+        Comprehensive handwritten notes covering the full Calculus II curriculum.
+        Topics include definite and indefinite integrals, integration techniques
+        (substitution, parts, partial fractions), sequences and series, power series,
+        Taylor and Maclaurin series, and an introduction to multivariable calculus.
+        <br /><br />
+        Notes are clearly organized by lecture, with worked examples and diagrams
+        throughout. Ideal for students at any university following a standard
+        Calculus II syllabus.
+      </p>
+
+      <!-- Meta info -->
+      <div class="item-detail__meta">
+        <div class="meta-row">
+          <span>Category</span>
+          <span>Notes</span>
+        </div>
+        <div class="meta-row">
+          <span>Subject</span>
+          <span>Mathematics</span>
+        </div>
+        <div class="meta-row">
+          <span>Condition</span>
+          <span>Digital / PDF</span>
+        </div>
+        <div class="meta-row">
+          <span>Pages</span>
+          <span>48 pages</span>
+        </div>
+        <div class="meta-row">
+          <span>Listed</span>
+          <span>April 20, 2026</span>
+        </div>
+      </div>
+
+      <!-- Seller info -->
+      <div class="item-detail__seller">
+        <div class="seller-avatar" aria-hidden="true">JS</div>
+        <div>
+          <p class="seller-name">Jane Smith</p>
+          <p class="seller-label">⭐ 4.9 · 14 sales · Member since 2024</p>
+        </div>
+        <a href="profile.html" class="btn btn-outline btn-sm" style="margin-left:auto;">
+          View Profile
+        </a>
+      </div>
+
+      <!-- Action buttons -->
+      <div class="item-detail__actions">
+        <button
+          class="btn btn-primary"
+          onclick="showToast('Added to cart!', 'success')"
+        >
+          🛒 Add to Cart
+        </button>
+        <button
+          class="btn btn-dark"
+          onclick="showToast('Message sent to seller!', 'success')"
+        >
+          💬 Contact Seller
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ── RELATED ITEMS ── -->
+  <section class="section" style="padding-top:0;">
+    <div class="section__header">
+      <h2 class="section__title">More <span>Like This</span></h2>
+      <a href="index.html" class="btn btn-outline btn-sm">View All</a>
+    </div>
+
+    <div class="cards-grid">
+
+      <article class="card">
+        <div class="card__image-wrap">
+          <img class="card__image"
+               src="https://picsum.photos/seed/notes5/400/300"
+               alt="Macroeconomics Notes" />
+        </div>
+        <div class="card__body">
+          <span class="card__category">Notes</span>
+          <h3 class="card__title">Macroeconomics – Semester Notes</h3>
+          <p class="card__desc">Typed notes from all lectures, includes diagrams and key definitions.</p>
+          <div class="card__footer">
+            <span class="card__price">$3.99</span>
+            <a href="item-detail.html" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__image-wrap">
+          <img class="card__image"
+               src="https://picsum.photos/seed/guide3/400/300"
+               alt="DSA Guide" />
+          <span class="card__badge">Free</span>
+        </div>
+        <div class="card__body">
+          <span class="card__category">Study Guides</span>
+          <h3 class="card__title">Data Structures &amp; Algorithms Guide</h3>
+          <p class="card__desc">Concise cheat-sheet covering arrays, trees, graphs, and Big-O.</p>
+          <div class="card__footer">
+            <span class="card__price free">Free</span>
+            <a href="item-detail.html" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__image-wrap">
+          <img class="card__image"
+               src="https://picsum.photos/seed/paper4/400/300"
+               alt="Physics Papers" />
+        </div>
+        <div class="card__body">
+          <span class="card__category">Past Papers</span>
+          <h3 class="card__title">Physics 101 – Past Exams (5 Years)</h3>
+          <p class="card__desc">Collection of past exam papers with full solutions for Physics 101.</p>
+          <div class="card__footer">
+            <span class="card__price">$2.50</span>
+            <a href="item-detail.html" class="btn btn-primary btn-sm">View</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <p>© 2026 <a href="index.html">StudentMarket</a> — Built for students, by students.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

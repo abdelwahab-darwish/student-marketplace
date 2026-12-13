@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile – Student Marketplace</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">📚 Student<span>Market</span></a>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="navbar__links">
+        <a href="index.html">Home</a>
+        <a href="add-item.html">Add Item</a>
+        <a href="profile.html" class="active">Profile</a>
+        <a href="login.html" class="btn-nav">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="profile-header">
+    <div class="profile-header__inner">
+      <div class="profile-avatar" id="avatar-initials">?</div>
+      <div class="profile-info">
+        <h1 class="profile-info__name" id="profile-name">Loading…</h1>
+        <p class="profile-info__email" id="profile-email"></p>
+        <div class="profile-stats">
+          <div class="stat">
+            <div class="stat__value" id="stat-listings">0</div>
+            <div class="stat__label">Listings</div>
+          </div>
+        </div>
+      </div>
+      <div class="profile-actions">
+        <a href="add-item.html" class="btn btn-primary btn-sm">+ Add Item</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <h2 class="section__title" style="margin-bottom:24px">My <span>Listings</span></h2>
+    <div class="cards-grid" id="my-listings">
+      <p class="text-muted">Loading your listings…</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 <a href="index.html">StudentMarket</a> — Built for students, by students.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Item – Student Marketplace</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">📚 Student<span>Market</span></a>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="navbar__links">
+        <a href="index.html">Home</a>
+        <a href="add-item.html" class="active">Add Item</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html" class="btn-nav">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── ADD ITEM FORM ── -->
+  <main class="add-item-page">
+    <div class="page-header">
+      <h1 class="page-title">List an Item</h1>
+      <p class="page-subtitle">Fill in the details below to list your study material for sale.</p>
+    </div>
+
+    <form id="add-item-form" novalidate>
+
+      <!-- Basic Info -->
+      <div class="form-section">
+        <p class="form-section__title">Basic Information</p>
+
+        <div class="form-group">
+          <label for="title">Title <span style="color:var(--accent)">*</span></label>
+          <input
+            type="text"
+            id="title"
+            name="title"
+            placeholder="e.g. Calculus II Complete Notes"
+            required
+          />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="category">Category <span style="color:var(--accent)">*</span></label>
+            <select id="category" name="category" required>
+              <option value="" disabled selected>Select a category</option>
+              <option value="notes">Notes</option>
+              <option value="books">Books</option>
+              <option value="guides">Study Guides</option>
+              <option value="past-papers">Past Papers</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="e.g. Mathematics, Physics"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Description <span style="color:var(--accent)">*</span></label>
+          <textarea
+            id="description"
+            name="description"
+            placeholder="Describe your item — condition, content, what's included…"
+            required
+          ></textarea>
+        </div>
+      </div>
+
+      <!-- Pricing -->
+      <div class="form-section">
+        <p class="form-section__title">Pricing</p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="price">Price ($) <span style="color:var(--accent)">*</span></label>
+            <input
+              type="number"
+              id="price"
+              name="price"
+              placeholder="0.00"
+              min="0"
+              step="0.01"
+              required
+            />
+            <p class="input-hint">Enter 0 to list for free.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="condition">Condition</label>
+            <select id="condition" name="condition">
+              <option value="new">New / Digital</option>
+              <option value="like-new">Like New</option>
+              <option value="good">Good</option>
+              <option value="fair">Fair</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image Upload -->
+      <div class="form-section">
+        <p class="form-section__title">Cover Image</p>
+
+        <div class="form-group">
+          <label class="file-upload-label" for="item-image">
+            <input type="file" id="item-image" name="item-image" accept="image/*" />
+            <div class="file-upload__icon">🖼️</div>
+            <p class="file-upload__text">
+              <span>Click to upload</span> or drag and drop<br />
+              PNG, JPG, WEBP up to 5 MB
+            </p>
+          </label>
+
+          <!-- Preview -->
+          <div id="image-preview">
+            <img src="" alt="Preview" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <button type="submit" class="btn btn-primary" style="flex:1; min-width:160px;">
+          🚀 Publish Listing
+        </button>
+        <a href="index.html" class="btn btn-outline" style="flex:1; min-width:160px;">
+          Cancel
+        </a>
+      </div>
+
+    </form>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <p>© 2026 <a href="index.html">StudentMarket</a> — Built for students, by students.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

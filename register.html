@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register – Student Marketplace</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">📚 Student<span>Market</span></a>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="navbar__links">
+        <a href="index.html">Home</a>
+        <a href="add-item.html">Add Item</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html" class="btn-nav">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── REGISTER FORM ── -->
+  <main class="form-page">
+    <div class="form-card">
+      <div class="form-card__logo">📚 Student<span>Market</span></div>
+      <h1 class="form-card__title">Create account</h1>
+      <p class="form-card__subtitle">
+        Already have an account? <a href="login.html">Sign in</a>
+      </p>
+
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Jane Smith"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@university.edu"
+            autocomplete="email"
+            required
+          />
+          <p class="input-hint">Use your university email for a verified badge.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="At least 6 characters"
+            autocomplete="new-password"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="confirm">Confirm password</label>
+          <input
+            type="password"
+            id="confirm"
+            name="confirm"
+            placeholder="Repeat your password"
+            autocomplete="new-password"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" style="margin-top:8px">
+          Create Account
+        </button>
+      </form>
+
+      <hr class="divider" />
+
+      <p class="text-center text-muted" style="font-size:0.85rem">
+        By registering you agree to our
+        <a href="#" style="color:var(--accent)">Terms</a> and
+        <a href="#" style="color:var(--accent)">Privacy Policy</a>.
+      </p>
+    </div>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <p>© 2026 <a href="index.html">StudentMarket</a> — Built for students, by students.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

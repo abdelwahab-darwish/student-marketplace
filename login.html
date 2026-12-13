@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login – Student Marketplace</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">📚 Student<span>Market</span></a>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="navbar__links">
+        <a href="index.html">Home</a>
+        <a href="add-item.html">Add Item</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html" class="btn-nav active">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── LOGIN FORM ── -->
+  <main class="form-page">
+    <div class="form-card">
+      <div class="form-card__logo">📚 Student<span>Market</span></div>
+      <h1 class="form-card__title">Welcome back</h1>
+      <p class="form-card__subtitle">
+        Don't have an account? <a href="register.html">Sign up free</a>
+      </p>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@university.edu"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          />
+          <p class="input-hint"><a href="#" style="color:var(--accent)">Forgot password?</a></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" style="margin-top:8px">
+          Sign In
+        </button>
+      </form>
+
+      <hr class="divider" />
+
+      <p class="text-center text-muted" style="font-size:0.85rem">
+        By signing in you agree to our
+        <a href="#" style="color:var(--accent)">Terms</a> and
+        <a href="#" style="color:var(--accent)">Privacy Policy</a>.
+      </p>
+    </div>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <p>© 2026 <a href="index.html">StudentMarket</a> — Built for students, by students.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

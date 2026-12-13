@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Marketplace – Buy &amp; Sell Study Materials</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">📚 Student<span>Market</span></a>
+      <button class="navbar__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="navbar__links">
+        <a href="index.html" class="active">Home</a>
+        <a href="add-item.html">Add Item</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html" class="btn-nav">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <h1 class="hero__title">Your Campus <span>Marketplace</span></h1>
+    <p class="hero__subtitle">Buy and sell notes, textbooks, and study materials with fellow students.</p>
+    <form class="search-bar" role="search">
+      <input type="text" placeholder="Search for notes, books, courses…" aria-label="Search items" />
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <!-- ── BROWSE ITEMS ── -->
+  <main class="section">
+    <div class="section__header">
+      <h2 class="section__title">Browse <span>Items</span></h2>
+      <a href="add-item.html" class="btn btn-primary btn-sm">+ List an Item</a>
+    </div>
+
+    <!-- Filter pills -->
+    <div class="filter-pills" role="group" aria-label="Filter by category">
+      <button class="pill active" data-category="all">All</button>
+      <button class="pill" data-category="notes">Notes</button>
+      <button class="pill" data-category="books">Books</button>
+      <button class="pill" data-category="guides">Study Guides</button>
+      <button class="pill" data-category="past-papers">Past Papers</button>
+    </div>
+
+    <!-- Cards are loaded from the database by main.js -->
+    <div class="cards-grid" id="items-grid">
+      <p class="text-muted">Loading items…</p>
+    </div>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <p>© 2026 <a href="index.html">StudentMarket</a> — Built for students, by students.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
